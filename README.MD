@@ -192,18 +192,18 @@ Progress will be tracked through individual development tickets.
 
 | Ticket | Engineering Task | Status |
 |---|---|---|
-| SDE-001 | Implement Task Domain Model | ⏳ In Progress |
-| SDE-002 | Write JUnit Unit Tests | ⬜ Planned |
-| SDE-003 | Implement TaskService and Interfaces | ⬜ Planned |
-| SDE-004 | Apply Inheritance and Polymorphism | ⬜ Planned |
-| SDE-005 | Develop Spring Boot REST APIs | ⬜ Planned |
-| SDE-006 | Connect PostgreSQL and Implement CRUD | ⬜ Planned |
-| SDE-007 | Implement Search, Filtering, and Pagination | ⬜ Planned |
-| SDE-008 | Implement User Registration and Login | ⬜ Planned |
-| SDE-009 | Implement JWT Authentication | ⬜ Planned |
-| SDE-010 | Implement Role-Based Authorization | ⬜ Planned |
-| SDE-011 | Write API and Integration Tests | ⬜ Planned |
-| SDE-012 | Integrate Docker and GitHub Actions | ⬜ Planned |
+| SDE-001 | Implement Task Domain Model |  Planned |
+| SDE-002 | Write JUnit Unit Tests |  Planned |
+| SDE-003 | Implement TaskService and Interfaces |  Planned |
+| SDE-004 | Apply Inheritance and Polymorphism |  Planned |
+| SDE-005 | Develop Spring Boot REST APIs |  Planned |
+| SDE-006 | Connect PostgreSQL and Implement CRUD |  Planned |
+| SDE-007 | Implement Search, Filtering, and Pagination |  Planned |
+| SDE-008 | Implement User Registration and Login |  Planned |
+| SDE-009 | Implement JWT Authentication |  Planned |
+| SDE-010 | Implement Role-Based Authorization |  Planned |
+| SDE-011 | Write API and Integration Tests |  Planned |
+| SDE-012 | Integrate Docker and GitHub Actions |  Planned |
 
 Additional tickets will cover refactoring, database transactions, performance, API documentation, security testing, and deployment.
 
