@@ -27,4 +27,41 @@ public class TaskTest {
     void shouldRejectWithBlankTitle(){
         assertThrows(IllegalArgumentException.class,()-> new Task("  ", "Learn Java"));
     }
+
+    @Test 
+    void shouldStartTodoTask(){
+        Task task = new Task("python" , "learn tuple in python");
+        task.startTask();
+        assertEquals(TaskStatus.IN_PROGRESS, task.getStatus());
+    }
+
+    @Test 
+    void shouldNotStartTaskIfNotInTodoState(){
+        Task task = new Task("python" , "learn tuple in python");
+        task.startTask();
+        assertThrows(IllegalStateException.class, ()-> task.startTask());
+    }
+
+    @Test
+    void shouldCompleteInProgressTask(){
+        Task task = new Task("python" , "learn tuple in python");
+        task.startTask();
+        task.completeTask();
+        assertEquals(TaskStatus.DONE, task.getStatus()); 
+    }
+
+    @Test 
+    void shouldNotCompleteTaskIfNotInProgressState(){
+        Task task = new Task("python" , "learn typle in python");
+        assertThrows(IllegalStateException.class, ()-> task.completeTask());
+    }
+
+    @Test
+    void shouldNotStartDoneTask(){
+           Task task = new Task("pthon" , "Learn tuple");
+           task.startTask();
+           task.completeTask();
+           assertThrows(IllegalStateException.class, ()-> task.startTask());
+
+    }
 }
