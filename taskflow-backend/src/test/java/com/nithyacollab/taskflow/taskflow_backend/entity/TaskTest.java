@@ -17,4 +17,9 @@ public class TaskTest {
     void shouldRejectWithNullTitle(){
         assertThrows(IllegalArgumentException.class,()-> new Task(null,"Learn Tuple in python"));
     }
+
+    @Test 
+    void shouldRejectWithEmptyTitle(){
+        assertThrows(IllegalArgumentException.class,()-> new Task("", null));
+    }
 }
