@@ -20,6 +20,11 @@ public class TaskTest {
 
     @Test 
     void shouldRejectWithEmptyTitle(){
-        assertThrows(IllegalArgumentException.class,()-> new Task("", null));
+        assertThrows(IllegalArgumentException.class,()-> new Task("", "Learn Java"));
+    }
+
+    @Test 
+    void shouldRejectWithBlankTitle(){
+        assertThrows(IllegalArgumentException.class,()-> new Task("  ", "Learn Java"));
     }
 }
